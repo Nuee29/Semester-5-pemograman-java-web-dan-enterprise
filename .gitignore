@@ -1,5 +1,6 @@
 # Target build output
-target/
+**/target/
+minggu-10.zip
 *.class
 *.jar
 *.war
